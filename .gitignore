@@ -1,0 +1,17 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go modules
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# Env files
+.env
+.env.local
