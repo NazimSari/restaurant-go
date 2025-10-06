@@ -1,6 +1,8 @@
 package routes
 
 import (
+	controller "restaurant/controllers"
+
 	"github.com/gin-gonic/gin"
 )
 
